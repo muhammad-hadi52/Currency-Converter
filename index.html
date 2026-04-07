@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Cuurency Converter</title>
+  </head>
+  <body>
+    <div class="container vh-100 d-flex">
+      <div class="row justify-content-center align-items-center w-100">
+        <div
+          class="box col-12 col-sm-10 col-md-8 col-xl-4 bg-light d-flex flex-column justify-content-center align-items-center p-4 rounded-4"
+        >
+          <h1 class="fs-3 fw-bold">Currency Converter</h1>
+          <form class="align-self-start form-control border-0 bg-light">
+            <div class="mb-3">
+              <label for="amount" class="form-label">Enter Amount</label>
+              <input type="number" class="form-control py-0" id="amount" />
+            </div>
+            <div
+              class="from-to-box d-flex justify-content-between align-items-center"
+            >
+              <div class="mb-3">
+                <p class="mb-1">From</p>
+                <div
+                  class="border select-box rounded-3 d-flex justify-content-center align-items-center px-1"
+                >
+                  <div>
+                    <img src="https://flagsapi.com/US/flat/32.png" alt="" />
+                  </div>
+                  <select
+                    name="from"
+                    id="currency"
+                    class="border-0 from bg-light fs-6 text-black-50 mx-1"
+                  ></select>
+                </div>
+              </div>
+              <i class="fa-solid fa-arrow-right-arrow-left fs-4"></i>
+              <div class="mb-3">
+                <p class="mb-1">To</p>
+                <div
+                  class="border select-box rounded-3 d-flex justify-content-center align-items-center px-1"
+                >
+                  <img src="https://flagsapi.com/PK/flat/32.png" alt="" />
+                  <select
+                    name="to"
+                    id="currency"
+                    class="border-0 to bg-light fs-6 text-black-50 mx-1"
+                  ></select>
+                </div>
+              </div>
+            </div>
+            <div class="rate-info-box text-center">
+              <p class="curr-rate-msg">USD to PKR</p>
+            </div>
+            <button type="submit" class="btn btn-primary form-control p-0">
+              Get Exchange Rate
+            </button>
+          </form>
+          <p class="curr-convert-msg text-center mt-2">
+            Click Above to get Rate
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="./script/codes.js"></script>
+    <script src="./script/app.js"></script>
+  </body>
+</html>

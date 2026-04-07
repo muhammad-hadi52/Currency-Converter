@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+body {
+  background-color: rgb(253, 216, 171);
+}
+
+.select-box {
+  width: max-content;
+}
+
+.btn {
+  background-color: rgb(88, 38, 136);
+}
